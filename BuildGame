@@ -1,0 +1,2 @@
+g++ source/main.cpp source/Game.cpp source/Player/Player.cpp source/Animation/Animation.cpp source/Animation/AnimationSystem.cpp source/Objects/Object.cpp source/Scene/SceneManager.cpp source/TestScenes/TestScene.cpp source/TestScenes/TestScene2.cpp source/Player/Soul.cpp -o DaGame -lsfml-graphics -lsfml-audio -lsfml-network -lsfml-window -lsfml-system 
+./DaGame
